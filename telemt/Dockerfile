@@ -6,7 +6,7 @@ FROM ${BUILD_FROM}
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 ARG BUILD_ARCH
-ARG TELEMT_VERSION=3.5.13
+ARG TELEMT_VERSION=3.5.14
 
 # hadolint ignore=DL3018
 RUN apk add --no-cache --no-progress \
